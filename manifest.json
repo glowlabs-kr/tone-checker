@@ -1,0 +1,40 @@
+{
+  "name": "톤체커 — 옷장·색조 AI 스타일러",
+  "short_name": "톤체커",
+  "description": "옷장·색조 사진 한 장으로 내 퍼스널컬러 톤에 맞는지 채점하고 코디 3세트·메이크업 처방을 만들어 주는 무제한 무료 오픈 베타 웹앱. 사진은 기기 안에서만 분석합니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "theme_color": "#F3EFE5",
+  "background_color": "#F3EFE5",
+  "categories": ["shopping", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
